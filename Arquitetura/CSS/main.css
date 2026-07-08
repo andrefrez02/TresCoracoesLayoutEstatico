@@ -2142,7 +2142,7 @@ img::after {
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url(../imagens/fotonaodisponivel.jpg);
+  background-image: url(../Imagens/fotonaodisponivel.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -6455,7 +6455,7 @@ label[data-toggle-label] {
   right: 0;
   width: 34px;
   height: 34px;
-  background: url("../icones/triangle-down-light.svg") no-repeat center;
+  background: url("../Icones/triangle-down-light.svg") no-repeat center;
   background-size: 20px;
   cursor: pointer;
 }
@@ -6554,7 +6554,7 @@ label[data-toggle-label] {
   position: absolute;
   top: 0;
   left: 0;
-  background-image: url("../icones/plus.svg");
+  background-image: url("../Icones/plus.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 10px;
@@ -6582,7 +6582,7 @@ label[data-toggle-label] {
 
 .tree-view[type="checkbox"]:checked + .tree-view-tip,
 .tree-view[type="checkbox"]:checked ~ :not(:checked) + .tree-view-tip {
-  background-image: url("../icones/minus.svg");
+  background-image: url("../Icones/minus.svg");
 }
 
 .tree-view-content {
@@ -6725,7 +6725,7 @@ label[data-toggle-label] {
   height: 100%;
   background-color: #fbbf3fc7;
   position: absolute;
-  background-image: url(../icones/playt.svg);
+  background-image: url(../Icones/playt.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
@@ -9669,7 +9669,7 @@ label[data-toggle-label] {
 }
 
 .home > .grupo {
-  background: url(../imagens/fundo.svg) no-repeat 30% -25%/60%,
+  background: url(../Imagens/fundo.svg) no-repeat 30% -25%/60%,
     linear-gradient(to bottom, #e9f5ff, #d9eaf9) no-repeat center/100%;
   padding-block: 60px;
 }
@@ -11027,7 +11027,7 @@ label[data-toggle-label] {
       rgba(99, 134, 152, 0.631373),
       rgba(239, 184, 66, 0.831373)
     ),
-    url(../imagens/pontilhado.svg);
+    url(../Imagens/pontilhado.svg);
   background-size: auto, 120px;
   display: flex;
   position: absolute;
@@ -11392,7 +11392,7 @@ label[data-toggle-label] {
   display: flex;
   width: 67px;
   height: 46px;
-  background: url(../icones/pele.svg) no-repeat #000;
+  background: url(../Icones/pele.svg) no-repeat #000;
   margin-left: -15px;
   background-color: #e9f5ff;
   background-blend-mode: darken;
@@ -11592,7 +11592,7 @@ label[data-toggle-label] {
   width: 100%;
   height: 85px;
   position: absolute;
-  background: url(../imagens/pontilhado.svg) center/8% 110% repeat;
+  background: url(../Imagens/pontilhado.svg) center/8% 110% repeat;
   bottom: 0;
   left: 0;
   z-index: -1;
@@ -11629,7 +11629,7 @@ label[data-toggle-label] {
   height: 100px;
   position: absolute;
   border-radius: 8px;
-  background: rgba(251, 191, 63, 0.780392) url(../icones/link.svg) no-repeat
+  background: rgba(251, 191, 63, 0.780392) url(../Icones/link.svg) no-repeat
     center/50%;
 }
 
@@ -11766,7 +11766,7 @@ label[data-toggle-label] {
 
 .site-footer__wrapper::after {
   content: "";
-  background: url(../imagens/igreja.svg) center/90% no-repeat;
+  background: url(../Imagens/igreja.svg) center/90% no-repeat;
   width: 400px;
   height: 510px;
   position: absolute;
