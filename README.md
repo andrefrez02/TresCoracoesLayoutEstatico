@@ -1,9 +1,9 @@
-# Aviso de Propriedade e Uso Restrito
+# Portal Três Corações — layout estático
 
-Este site foi integralmente desenvolvido por mim durante meu período de atuação na Webnets, empresa na qual trabalhei anteriormente. Apesar de a codificação ter sido feita por mim, os direitos de uso e as licenças do site pertencem exclusivamente à referida empresa.
-O site está sendo exibido apenas para fins de portfólio e estudo, com o objetivo de demonstrar minhas habilidades técnicas e minha experiência profissional.
+Layout que desenvolvi na Webnets, em 2023, como proposta para o novo portal da Prefeitura de Três Corações (MG).
 
-Por esse motivo, a divulgação do link é estritamente proibida. A visualização é permitida somente com minha autorização prévia, e qualquer forma de compartilhamento não autorizado será considerada inadequada.
-Ressalto ainda que os códigos e identificações relacionados aos direitos autorais da empresa não estão disponíveis neste ambiente e não serão exibidos ou compartilhados sob nenhuma circunstância.
+A proposta não foi adotada e o site nunca foi publicado. Esta versão estática está aqui como amostra de portfólio do trabalho de HTML, SASS, JavaScript e acessibilidade (meta de 100% no Lighthouse).
 
-Para mais informações ou para conhecer o site original, acesse diretamente o endereço oficial da Webnets (https://webnets.com.br).
+Os direitos sobre o projeto são da Webnets. O código está visível para consulta, sem licença de uso.
+
+Mais detalhes no meu portfólio: https://frezdev.com.br/estante/
